@@ -6,8 +6,13 @@
 
 ---
 
-## 📌 Project Overview
-This project is a web-based secure messaging application that allows users to register, log in securely, and exchange encrypted messages. It is designed to demonstrate the practical application of cryptographic concepts, specifically secure password hashing and symmetric encryption.
+## 📌 Project Overview / نظرة عامة على المشروع
+
+**Project Description:** A cybersecurity web app simulating a secure messaging system featuring password hashing and Caesar Cipher encryption. The project was evaluated by a university teaching assistant and awarded the full final grade.
+**My Role:** I led a team of 5 engineers to build the application. I effectively managed the project timeline, delegated tasks, and contributed to the technical development of the system.
+
+**وصف المشروع:** تطبيق ويب للأمن السيبراني يحاكي نظام مراسلة آمن يعتمد على تشفير كلمات المرور والمراسلات (باستخدام خوارزمية قيصر). تمت مناقشة المشروع وتقييمه من قِبل معيد بالجامعة وحصلنا فيه على الدرجة النهائية.
+**دوري في المشروع:** قُدت فريقاً مكوناً من 5 مهندسين لتطوير التطبيق؛ حيث توليت إدارة المشروع، وتوزيع المهام، وتنظيم الوقت بكفاءة عالية، إلى جانب مشاركتي التقنية في برمجة النظام.
 
 ---
 
