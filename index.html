@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تطبيق مشروع الامن السيبراني</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bcryptjs/2.4.3/bcrypt.min.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>التطبيق الآمن للمراسلة</h2>
+
+    <div id="registerSection" class="section">
+        <h3>1. تسجيل مستخدم جديد</h3>
+        <input type="text" id="regUser" placeholder="اسم المستخدم">
+        <input type="password" id="regPass" placeholder="كلمة المرور">
+        <button onclick="registerUser()">إنشاء حساب</button>
+        <div id="regResult" class="result-box hidden"></div>
+    </div>
+
+    <div id="loginSection" class="section">
+        <h3>2. تسجيل الدخول</h3>
+        <input type="text" id="logUser" placeholder="اسم المستخدم">
+        <input type="password" id="logPass" placeholder="كلمة المرور">
+        <button onclick="loginUser()">دخول</button>
+        <div id="logResult" class="result-box hidden"></div>
+    </div>
+
+    <div id="messageSection" class="section hidden">
+        <h3>3. إرسال رسالة مشفرة (Caesar)</h3>
+        <p>مرحباً <span id="currentUser" style="font-weight:bold; color:var(--secondary)"></span></p>
+        
+        <input type="text" id="receiverUser" placeholder="اسم المستخدم المستلم">
+        <input type="text" id="msgText" placeholder="اكتب رسالتك هنا (بالإنجليزية)">
+        <input type="number" id="shiftValue" placeholder="مقدار الإزاحة (Shift)" value="3">
+        <button onclick="sendMessage()">إرسال الرسالة (تشفير)</button>
+        <div id="msgResult" class="result-box hidden"></div>
+
+        <hr style="margin: 20px 0; border: 0; border-top: 1px solid #ddd;">
+
+        <h3>4. صندوق الوارد (فك التشفير)</h3>
+        <button onclick="loadMessages()">تحميل رسائلي</button>
+        <div id="inbox" style="margin-top: 15px;"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
