@@ -1,47 +1,51 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>تطبيق مشروع الامن السيبراني</title>
+    <title>Secure Messaging Web App</title>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bcryptjs/2.4.3/bcrypt.min.js"></script>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
 <div class="container">
-    <h2>التطبيق الآمن للمراسلة</h2>
+    <h2>Secure Messaging Application</h2>
 
+    <!-- User Registration -->
     <div id="registerSection" class="section">
-        <h3>1. تسجيل مستخدم جديد</h3>
-        <input type="text" id="regUser" placeholder="اسم المستخدم">
-        <input type="password" id="regPass" placeholder="كلمة المرور">
-        <button onclick="registerUser()">إنشاء حساب</button>
+        <h3>1. User Registration</h3>
+        <input type="text" id="regUser" placeholder="Username">
+        <input type="password" id="regPass" placeholder="Password">
+        <button onclick="registerUser()">Register</button>
         <div id="regResult" class="result-box hidden"></div>
     </div>
 
+    <!-- Login Section -->
     <div id="loginSection" class="section">
-        <h3>2. تسجيل الدخول</h3>
-        <input type="text" id="logUser" placeholder="اسم المستخدم">
-        <input type="password" id="logPass" placeholder="كلمة المرور">
-        <button onclick="loginUser()">دخول</button>
+        <h3>2. Login</h3>
+        <input type="text" id="logUser" placeholder="Username">
+        <input type="password" id="logPass" placeholder="Password">
+        <button onclick="loginUser()">Login</button>
         <div id="logResult" class="result-box hidden"></div>
     </div>
 
+    <!-- Secure Messaging Section -->
     <div id="messageSection" class="section hidden">
-        <h3>3. إرسال رسالة مشفرة (Caesar)</h3>
-        <p>مرحباً <span id="currentUser" style="font-weight:bold; color:var(--secondary)"></span></p>
+        <h3>3. Send Encrypted Message (Caesar Cipher)</h3>
+        <p>Welcome, <span id="currentUser" style="font-weight:bold; color:var(--secondary)"></span>!</p>
         
-        <input type="text" id="receiverUser" placeholder="اسم المستخدم المستلم">
-        <input type="text" id="msgText" placeholder="اكتب رسالتك هنا (بالإنجليزية)">
-        <input type="number" id="shiftValue" placeholder="مقدار الإزاحة (Shift)" value="3">
-        <button onclick="sendMessage()">إرسال الرسالة (تشفير)</button>
+        <input type="text" id="receiverUser" placeholder="Recipient Username">
+        <input type="text" id="msgText" placeholder="Type your message here (A-Z)">
+        <input type="number" id="shiftValue" placeholder="Shift Value (Key)" value="3">
+        <button onclick="sendMessage()">Encrypt & Send</button>
         <div id="msgResult" class="result-box hidden"></div>
 
         <hr style="margin: 20px 0; border: 0; border-top: 1px solid #ddd;">
 
-        <h3>4. صندوق الوارد (فك التشفير)</h3>
-        <button onclick="loadMessages()">تحميل رسائلي</button>
+        <!-- Inbox / Decryption Section -->
+        <h3>4. Inbox (Decryption)</h3>
+        <button onclick="loadMessages()">Load My Messages</button>
         <div id="inbox" style="margin-top: 15px;"></div>
     </div>
 </div>
